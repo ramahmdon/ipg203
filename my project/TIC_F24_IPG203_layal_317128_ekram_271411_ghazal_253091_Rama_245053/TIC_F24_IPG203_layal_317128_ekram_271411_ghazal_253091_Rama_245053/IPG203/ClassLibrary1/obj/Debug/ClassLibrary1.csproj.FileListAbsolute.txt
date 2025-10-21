@@ -1,0 +1,6 @@
+E:\F24\Done\46_ليال\IPG203\ClassLibrary1\bin\Debug\ClassLibrary1.dll
+E:\F24\Done\46_ليال\IPG203\ClassLibrary1\bin\Debug\ClassLibrary1.pdb
+E:\F24\Done\46_ليال\IPG203\ClassLibrary1\obj\Debug\ClassLibrary1.csproj.AssemblyReference.cache
+E:\F24\Done\46_ليال\IPG203\ClassLibrary1\obj\Debug\ClassLibrary1.csproj.CoreCompileInputs.cache
+E:\F24\Done\46_ليال\IPG203\ClassLibrary1\obj\Debug\ClassLibrary1.dll
+E:\F24\Done\46_ليال\IPG203\ClassLibrary1\obj\Debug\ClassLibrary1.pdb
